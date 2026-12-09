@@ -6,7 +6,7 @@
   "id": "did:web:durga0417.github.io:DID:dev1",
   "verificationMethod": [
     {
-      "publicKeyMultibase": "z6Mkp9VnX5NTHg8YPMj2PVV3y7xW6AYqZNrgNDkodyp4fCKD",
+      "publicKeyMultibase": "z6MkknctRzbUeC71SCbtbdS4xyCqGbj4bCcqSehLDS8RfhAJ",
       "controller": "did:web:durga0417.github.io:DID:dev1",
       "id": "did:web:durga0417.github.io:DID:dev1#EyEpagv9Wn78AcUohEc7QBRRDCK907cehYMW-v8VLMw",
       "type": "Ed25519VerificationKey2020",
